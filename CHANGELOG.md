@@ -10,6 +10,15 @@ that removes or narrows it waits for the next major, as stated in
 
 ## [Unreleased]
 
+## [1.0.5] - 2026-12-07
+
+### Changed
+
+- Built and tested against JUnit 5.14.5. JUnit stays a provided dependency,
+  so projects keep the JUnit version they declare. The public API and port
+  reservation behavior are unchanged.
+- Updated GitHub Actions for Java setup and CodeQL.
+
 ## [1.0.4] - 2026-11-23
 
 ### Changed
@@ -126,7 +135,8 @@ that removes or narrows it waits for the next major, as stated in
   `20000-29999` and `4000` milliseconds.
 - `NoFreePortException` with actionable diagnostics when a range is exhausted.
 
-[Unreleased]: https://github.com/newink/ephpo/compare/v1.0.4...HEAD
+[Unreleased]: https://github.com/newink/ephpo/compare/v1.0.5...HEAD
+[1.0.5]: https://github.com/newink/ephpo/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/newink/ephpo/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/newink/ephpo/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/newink/ephpo/compare/v1.0.1...v1.0.2

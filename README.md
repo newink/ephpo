@@ -22,7 +22,7 @@ Maven:
 <dependency>
   <groupId>codes.ivanov</groupId>
   <artifactId>ephpo</artifactId>
-  <version>1.0.4</version>
+  <version>1.0.5</version>
   <scope>test</scope>
 </dependency>
 ```
@@ -30,7 +30,7 @@ Maven:
 Gradle:
 
 ```groovy
-testImplementation 'codes.ivanov:ephpo:1.0.4'
+testImplementation 'codes.ivanov:ephpo:1.0.5'
 ```
 
 ## Use with JUnit
