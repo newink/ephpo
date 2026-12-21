@@ -10,6 +10,14 @@ that removes or narrows it waits for the next major, as stated in
 
 ## [Unreleased]
 
+## [1.0.6] - 2026-12-21
+
+### Changed
+
+- Updated Maven to 3.10.3 and Surefire and Failsafe to 3.7.0. The public API
+  and port reservation behavior are unchanged.
+- Updated GitHub Actions for CodeQL.
+
 ## [1.0.5] - 2026-12-07
 
 ### Changed
@@ -135,7 +143,8 @@ that removes or narrows it waits for the next major, as stated in
   `20000-29999` and `4000` milliseconds.
 - `NoFreePortException` with actionable diagnostics when a range is exhausted.
 
-[Unreleased]: https://github.com/newink/ephpo/compare/v1.0.5...HEAD
+[Unreleased]: https://github.com/newink/ephpo/compare/v1.0.6...HEAD
+[1.0.6]: https://github.com/newink/ephpo/compare/v1.0.5...v1.0.6
 [1.0.5]: https://github.com/newink/ephpo/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/newink/ephpo/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/newink/ephpo/compare/v1.0.2...v1.0.3
